@@ -1,0 +1,21 @@
+{
+  "name": "practice-28-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.6.1",
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.4"
+  }
+}
